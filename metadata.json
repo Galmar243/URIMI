@@ -1,0 +1,6 @@
+{
+  "name": "URUMI Berango",
+  "description": "Restaurante asiático y japonés de buffet premium en Berango, Bizkaia. Experiencia gastronómica de sushi, nigiri, uramaki y especialidades asiáticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

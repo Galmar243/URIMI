@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-urumi-petrol: #075B53;
+  --color-urumi-dark: #063F3A;
+  --color-urumi-navy: #173D59;
+  --color-urumi-ivory: #E8E2D5;
+  --color-urumi-ivory-light: #F5F2EB;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #063F3A;
+    background-color: #075B53;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle Japanese washi-inspired texture for deep petrol green surfaces */
+.bg-washi-petrol {
+  background-color: #075B53;
+  background-image:
+    radial-gradient(rgba(232, 226, 213, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(23, 61, 89, 0.22) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.bg-washi-dark {
+  background-color: #063F3A;
+  background-image:
+    radial-gradient(rgba(232, 226, 213, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Subtle Seigaiha wave hairline pattern for Japanese accent framing */
+.bg-seigaiha-subtle {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='40' viewBox='0 0 80 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E8E2D5' stroke-opacity='0.06' stroke-width='1'%3E%3Ccircle cx='40' cy='40' r='36'/%3E%3Ccircle cx='40' cy='40' r='26'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3Ccircle cx='0' cy='40' r='36'/%3E%3Ccircle cx='0' cy='40' r='26'/%3E%3Ccircle cx='80' cy='40' r='36'/%3E%3Ccircle cx='80' cy='40' r='26'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-seigaiha-navy {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='40' viewBox='0 0 80 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23173D59' stroke-opacity='0.07' stroke-width='1'%3E%3Ccircle cx='40' cy='40' r='36'/%3E%3Ccircle cx='40' cy='40' r='26'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3Ccircle cx='0' cy='40' r='36'/%3E%3Ccircle cx='0' cy='40' r='26'/%3E%3Ccircle cx='80' cy='40' r='36'/%3E%3Ccircle cx='80' cy='40' r='26'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
